@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">AuditGate</title>
+  <desc id="desc">Field service billing with PostgreSQL 16 and Docker Compose. A lilac work order and a cream invoice carry a red MATCHED stamp on a tangerine background.</desc>
+  <defs>
+    <pattern id="ink" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(22)">
+      <circle cx="4" cy="4" r="1.55" fill="#2b1832"/>
+    </pattern>
+    <clipPath id="ticket"><path d="M18 0H611a13 13 0 0 0 26 0h545q18 0 18 18v264q0 18-18 18H637a13 13 0 0 0-26 0H18q-18 0-18-18V18Q0 0 18 0Z"/></clipPath>
+    <path id="stub" d="M9 0H209Q218 0 218 9V163a10 10 0 0 0 0 20v41q0 9-9 9H9q-9 0-9-9v-41a10 10 0 0 0 0-20V9Q0 0 9 0Z"/>
+    <path id="barcode" stroke="currentColor" stroke-width="26" stroke-dasharray="3 2 1 3 6 2 3 2 1 2 5 5 2 2 8 2 2 4 2 2 1 3 4 1 1 2 3 2 2 1 6 2 2 4 2 3 1 2 6 2 1 1" d="M21 203H197"/>
+  </defs>
+  <g clip-path="url(#ticket)" fill="#26162c" font-family="Arial, Helvetica, sans-serif">
+    <rect width="1200" height="300" fill="#ff7247"/>
+    <circle cx="916" cy="156" r="236" fill="url(#ink)" opacity=".54"/>
+    <path d="M624 15V285" stroke="#632836" stroke-width="2" stroke-dasharray="7 8"/>
+    <g transform="translate(54 43)">
+      <path d="M0 16 9 0h8L8 16Zm14 0 9-16h8l-9 16Zm14 0 9-16h8l-9 16Z"/>
+      <text x="58" y="15" font-size="16" font-weight="bold" letter-spacing="2.6">FIELD SERVICE BILLING</text>
+    </g>
+    <text x="48" y="161" font-size="103" font-family="'Arial Black', Arial, sans-serif" font-weight="900" letter-spacing="-6" stroke="#26162c" stroke-width="1.8">AuditGate</text>
+    <text x="54" y="202" font-size="24" font-weight="bold" letter-spacing="-.55">Trace service jobs to their invoices.</text>
+    <path d="M55 227H553" stroke="#422238" stroke-width="1.6"/>
+    <text x="54" y="257" font-family="Consolas, 'Courier New', monospace" font-size="17" font-weight="bold" letter-spacing=".9">POSTGRESQL 16 / DOCKER COMPOSE</text>
+    <path d="M527 249h26m-11-9 11 9-11 9" fill="none" stroke="#26162c" stroke-width="3"/>
+    <g stroke="#26162c" stroke-width="3" stroke-linejoin="round">
+      <g transform="translate(702 36) rotate(-12 109 116)">
+        <use xlink:href="#stub" x="6" y="7" fill="#26162c"/>
+        <use xlink:href="#stub" fill="#c5b2ff"/>
+        <path d="M21 48H197" stroke-width="2"/>
+        <text x="20" y="34" stroke="none" font-weight="900" font-size="19" letter-spacing=".9">WORK ORDER</text>
+        <text x="19" y="97" stroke="none" font-family="Consolas, 'Courier New', monospace" font-weight="bold" font-size="38" letter-spacing="-1">#005</text>
+        <path d="M21 118h98m-98 14h77m-77 14h112" stroke-width="5"/>
+        <path d="M11 173H207" stroke-width="2" stroke-dasharray="6 5"/>
+        <use xlink:href="#barcode" color="#26162c"/>
+      </g>
+      <g transform="translate(871 35) rotate(9 109 116)">
+        <use xlink:href="#stub" x="6" y="7" fill="#26162c"/>
+        <use xlink:href="#stub" fill="#fff4d6"/>
+        <text x="20" y="34" stroke="none" font-weight="900" font-size="20" letter-spacing=".6">INVOICE</text>
+        <text x="197" y="34" text-anchor="end" stroke="none" font-family="Consolas, 'Courier New', monospace" font-weight="bold" font-size="19">#005</text>
+        <path d="M21 48H197" stroke-width="2"/>
+        <path d="M21 68h95m43 0h38M21 84h64m74 0h38M21 100h104m34 0h38" stroke-width="4"/>
+        <path d="M11 173H207" stroke-width="2" stroke-dasharray="6 5"/>
+        <use xlink:href="#barcode" color="#26162c"/>
+        <g transform="translate(110 132) rotate(-23)" stroke="#c72b26" fill="#c72b26">
+          <rect x="-101" y="-26" width="202" height="52" rx="6" fill="#fff4d6" stroke="#fff4d6" stroke-width="9"/>
+          <rect x="-101" y="-26" width="202" height="52" rx="6" fill="none" stroke-width="4"/>
+          <path d="M-85-1l8 8 14-17" stroke-width="5" fill="none"/>
+          <text x="-51" y="10" font-size="28" letter-spacing=".45" font-weight="bold" stroke-width=".65">MATCHED</text>
+        </g>
+      </g>
+      <path d="M1103 32l11-17m3 29 23-11m-18 26h17" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

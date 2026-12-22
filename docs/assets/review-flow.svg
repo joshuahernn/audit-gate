@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="296" viewBox="0 0 1080 296" role="img" aria-labelledby="flow-title flow-desc">
+  <title id="flow-title">AuditGate v1.0 design for a review request</title>
+  <desc id="flow-desc">FastAPI verifies the user. PostgreSQL restricts all records to the authorized scope. SQL returns billing findings. The AI can only flag service notes for human review.</desc>
+  <defs>
+    <marker id="tip" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1l5 3-5 3" fill="none" stroke="#311d36" stroke-width="1.5" stroke-linejoin="round"/></marker>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#26162c">
+    <rect width="1080" height="296" rx="20" fill="#fff7eb"/>
+    <path fill="#ff7247" d="M27 44l10-17h8L35 44zm15 0 10-17h8L50 44zm15 0 10-17h8L65 44z"/>
+    <text x="88" y="43" font-size="17" font-weight="bold" letter-spacing="2">V1.0 DESIGN</text>
+    <text x="268" y="43" font-size="19" font-weight="bold" font-family="Consolas, monospace">POST /api/v1/ops-review</text>
+    <g fill="none" stroke="#311d36" stroke-width="2.5">
+      <path d="M238 160h44" marker-end="url(#tip)"/>
+      <path d="M535 160h44q9 0 9-9V89q0-9 9-9h43" marker-end="url(#tip)"/>
+      <path d="M578 160q10 0 10 10v37q0 9 9 9h43" marker-end="url(#tip)"/>
+      <circle cx="588" cy="160" r="5" fill="#311d36"/>
+      <rect x="28" y="96" width="210" height="128" rx="12" fill="#fffdf9"/>
+      <rect x="291" y="96" width="244" height="128" rx="12" fill="#fffdf9"/>
+      <rect x="649" y="24" width="403" height="112" rx="12" fill="#ff916d"/>
+      <rect x="649" y="160" width="403" height="112" rx="12" fill="#d7c9ff"/>
+    </g>
+    <g font-size="24" font-weight="bold">
+      <text x="48" y="134">FastAPI</text>
+      <text x="311" y="134">PostgreSQL</text>
+      <text x="671" y="60">SQL billing findings</text>
+      <text x="671" y="196">AI review flags</text>
+    </g>
+    <g font-size="20">
+      <text x="48" y="169">Verify the JWT</text><text x="48" y="196">and user role.</text>
+      <text x="311" y="169">Apply tenant and</text><text x="311" y="196">assignment policies.</text>
+      <text x="671" y="91">Compare net charges with the</text><text x="671" y="116">agreed price for each job.</text>
+      <text x="671" y="227">Classify authorized notes and flag</text><text x="671" y="252">uncertain cases for a person to review.</text>
+    </g>
+  </g>
+</svg>

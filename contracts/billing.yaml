@@ -1,0 +1,11 @@
+billing:
+  job_rules:
+    completed: compare_to_price
+    cancelled: compare_to_zero
+    open: skip
+
+  invoice_status: posted
+
+  transaction_signs:
+    charge: 1
+    credit: -1
